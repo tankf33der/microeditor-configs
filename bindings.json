@@ -1,0 +1,6 @@
+{
+    "Alt-/": "lua:comment.comment",
+    "Alt-l": "lua:initlua.ixio",
+    "CtrlR": "lua:initlua.runme",
+    "CtrlUnderscore": "lua:comment.comment"
+}
